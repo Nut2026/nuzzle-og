@@ -6,6 +6,12 @@ Try the shoes of someone learning Python fresh and the same someone who desperat
 
 That said, time-travel mode on. Have fun!
 
+(OG `README.md` below)
+
+(pardon the line breaks, please)
+
+---
+
 # Telegram Handler
 
 A userbot-powered program made using Telethon, allowing users to manage across multiple Telegram groups in their Python terminal using simple command syntax.
@@ -31,6 +37,6 @@ Looking forward to seeing you there!
 
 ---
 
-> Message from the very same owner a couple months later: NuzTub is extinct, by the way. I got to create it but there's nothing in it. I do, however, maintain a new channel... That's https://t.me/stickinurmind. It's everything wit. Yes, they are all AI. 😁
+**Message** from the very same owner a couple months later: NuzTub is extinct, by the way. I got to create it but there's nothing in it. I do, however, maintain a new channel... That's https://t.me/stickinurmind. Originally for my Luanti adventures but I cut that out as I don't do well with games, as always. It's now everything wit. Yes, they are all AI. 😁
 
 Happy coding!!

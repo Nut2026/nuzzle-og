@@ -1,0 +1,9 @@
+# message from Nuz a couple months after this file was (half-heartedly, i think) created:
+# i have yet to have the best practice of creating a .venv while importing, nor that i seem to understand
+# that pycache exists in here. remember to add them here if you ever decide to commit them to github!
+
+# Telegram session files
+*.session
+
+# Configuration files
+config.json

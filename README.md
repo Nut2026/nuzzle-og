@@ -1,4 +1,8 @@
-**NOTE:** This repo is a very very legacy version of Nuzzle. You can find the refactored, modern, and more usable version of Nuzzle [here](https://github.com/Nut2026/nuzzle). I kept this noob version as this is one of my earliest experiments cus I wanna remember just how noob it is. Maybe laugh at it a bit fifty years later. I also put it here for you to try it, really :) Try the shoes of someone who desperately wanted to code at least a little usable something and kept adding stuff with every discovery until it went out of hand. Say, it lacks a lot of best practices production-ready projects have. It's too much of a project than a program. Example red flags include (a bunch of) missing files in `.gitignore`, storing API details in a simple `config.json`, and only one giga file for like the twenty commands it supports. Oh, and no `requirements.txt`. I'm sorry, you have to install them with every failed `python main.py`. Really.
+**NOTE:** This repo is a very very legacy version of Nuzzle. You can find the refactored, modern, and more usable version of Nuzzle [here](https://github.com/Nut2026/nuzzle). 
+
+I kept this noob version as this is one of my earliest experiments cus I wanna remember just how noob it is. Maybe laugh at it a bit fifty years later. I also put it here for you to try it, really :) 
+
+Try the shoes of someone learning Python fresh and the same someone who desperately wanted to code at least a little usable something and kept adding stuff with every discovery until it went out of hand. Say, it lacks a lot of best practices production-ready projects have. It's too much of a project than a program. Example red flags include (a bunch of) missing files in `.gitignore`, storing API details in a simple `config.json`, and only one giga file for like the twenty commands it supports. Oh, and no `requirements.txt`. I'm sorry, you have to install them with every failed `python main.py`. Really.
 
 That said, time-travel mode on. Have fun!
 
